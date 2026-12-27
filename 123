@@ -1,0 +1,1 @@
+$apps = 'Valve.Steam','Telegram.TelegramDesktop','Discord.Discord','Google.Chrome','Mozilla.Firefox','Happ.Happ','WiseCleaner.WiseCare365','WiseCleaner.WiseMemoryOptimizer'; foreach ($id in $apps) { winget install --id $id --exact --source winget --silent --accept-package-agreements --accept-source-agreements }
